@@ -1,0 +1,27 @@
+# Python environments
+xception_env/
+mediapipe_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large datasets
+Dataset/
+Extracted_Frames/
+Extracted_Frames_Test/
+Face_Cropped_Dataset/
+
+# External repository
+DeepfakeBench/
+
+# Model weights
+models/*.pth
+models/*.pt
+
+# Temporary files
+pip_cache/
+face_inspection/
+test_samples/
