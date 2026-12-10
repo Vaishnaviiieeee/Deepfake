@@ -76,7 +76,7 @@ else:
 
             number = number + 1
 
-    # Save result
+    # Save the result
     cv2.imwrite(output_path, image)
 
     print("Saved:", output_path)
